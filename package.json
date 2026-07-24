@@ -1,0 +1,20 @@
+{
+  "name": "page-pulse-monorepo",
+  "version": "1.0.0",
+  "description": "Page Pulse - Digital Heroes SDE Assignment Monorepo (frontend + backend)",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev": "npm run dev --prefix frontend",
+    "start": "npm start --prefix backend",
+    "test": "npm test --prefix backend",
+    "build": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "digital-heroes",
+    "sde",
+    "page-pulse"
+  ],
+  "author": "Digital Heroes Candidate",
+  "license": "MIT"
+}
