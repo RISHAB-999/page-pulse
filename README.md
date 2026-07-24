@@ -159,6 +159,12 @@ VITE_API_URL=http://localhost:5000/api
 
 ---
 
+## 🤖 AI Usage Disclosure
+
+I used ChatGPT to assist with brainstorming, debugging deployment issues, reviewing code structure, improving documentation, and refining the user interface. All implementation decisions, integration, testing, debugging, and final code modifications were completed by me after reviewing and validating the suggestions.
+
+---
+
 ## 🧪 Testing
 
 Run backend unit and integration tests using Jest & Supertest:
@@ -172,3 +178,4 @@ npm test
 
 ## 📜 Footer Compliance Note
 *Built for Digital Heroes Training Task* — [`https://digitalheroesco.com`](https://digitalheroesco.com)
+
